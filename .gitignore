@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+package-lock.json
+package.json
+
+# Cloudflare
+.wrangler/
+.dev.vars
+wrangler.toml.bak
+
+# Environment variables (if any secrets were used)
+.env
+.env.local
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Assignment file (provided by company, not part of submission) 
+*.pdf
+Axioma*.md
+
+# Temporary files
+*.tmp
+.cache/

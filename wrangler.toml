@@ -1,0 +1,13 @@
+name = "axioma-edge-worker"
+main = "worker.js"
+compatibility_date = "2023-10-25"
+
+# We don't need to specify routes for local development, 
+# but in production this would match *advertiseinchatgpt.com/*
+
+[vars]
+ORIGIN_HOSTNAME = "advertiseinchatgpt.com"
+LOGGING_ENDPOINT = "https://webhook.site/f8f37ce0-364a-4e5b-9c54-a7539bba7d46"
+
+# Storing the list as a JSON string allows us to modify it without changing code
+AI_CRAWLERS = '["GPTBot", "ChatGPT-User", "Google-Extended", "ClaudeBot", "Omgilibot", "FacebookBot", "Twitterbot", "Bytespider", "CCBot"]'
